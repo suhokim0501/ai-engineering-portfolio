@@ -1,1 +1,864 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="김수호의 AI 시스템, 조합 최적화, 컴퓨터 비전 프로젝트 포트폴리오"><meta name="theme-color" content="#faf9f6"><title>Suho Kim | Engineering Portfolio</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:#faf9f6;color:#202323;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif;font-size:15px;line-height:1.75;word-break:keep-all}a{color:inherit;text-decoration:none}button{font:inherit}a:focus-visible,summary:focus-visible{outline:2px solid #2458d9;outline-offset:5px}::selection{background:#d9e4ff} .wrap{width:min(1160px,calc(100% - 96px));margin:auto}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11px;letter-spacing:.09em;text-transform:uppercase}.muted{color:#646965}.top{position:sticky;top:0;z-index:5;background:rgba(250,249,246,.96);backdrop-filter:blur(14px);border-bottom:1px solid #e2e1dc}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:-.045em;font-size:19px;display:flex;align-items:center;gap:10px}.mark{display:grid;place-items:center;background:#222523;color:#fff;border-radius:50%;width:29px;height:29px;font-size:11px;letter-spacing:-.04em}.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600}.navlinks a:hover{color:#2458d9}.navlinks .gh{border:1px solid #c9ccc6;padding:7px 13px;border-radius:5px}.hero{padding:76px 0 56px;display:grid;grid-template-columns:1fr 255px;align-items:end;gap:60px}.introline{display:flex;align-items:center;gap:12px;color:#606b75}.introline::before{content:"";height:1px;width:29px;background:#2458d9}.hero h1{font-size:clamp(56px,8vw,108px);font-weight:750;line-height:.96;letter-spacing:-.081em;margin:20px 0 24px}.hero h1 span{display:block;color:#2458d9}.hero p{font-size:17px;color:#5d625e;max-width:660px;margin:0;line-height:1.9}.hero .ko{font-size:21px;font-weight:750;color:#202323;letter-spacing:-.04em;margin-bottom:12px}.side{border-top:2px solid #242927;padding-top:12px;padding-bottom:3px}.side p{font-size:13px;line-height:1.7;color:#60645f;margin:10px 0}.side strong{display:block;font-size:16px;color:#242927}.side a{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:#2458d9}.sectionhead{border-top:1px solid #bfc3ba;display:flex;align-items:baseline;justify-content:space-between;padding:17px 0 25px;gap:16px}.sectionhead h2{margin:0;font-size:25px;letter-spacing:-.05em}.sectionhead span{color:#676f66}.project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;padding:24px 0 35px;border-bottom:1px solid #d9dbd4;align-items:center}.visual{overflow:hidden;border:1px solid #d8ddd4;border-radius:7px;line-height:0;background:#edf1f8}.visual svg{width:100%;height:auto;display:block}.project:nth-of-type(2) .visual{background:#edf2ed}.project:nth-of-type(3) .visual{background:#f0ece7}.project h3{font-size:clamp(24px,3vw,34px);line-height:1.25;letter-spacing:-.05em;margin:10px 0 4px}.eng{color:#666b66;font-size:13px}.projmeta{display:flex;align-items:center;gap:12px;color:#646e65;flex-wrap:wrap}.projmeta .mono{color:#2458d9;font-weight:700}.description{color:#575f59;font-size:14px;margin:15px 0 17px;line-height:1.85}.metric{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}.metric strong{font-size:30px;line-height:1.15;letter-spacing:-.055em}.metric span{font-size:12px;color:#646b64}.tags{display:flex;flex-wrap:wrap;gap:6px 12px;font-family:ui-monospace,monospace;color:#606965;font-size:11px;margin-bottom:18px}.tags span:before{content:'#';color:#a0a9a1}.links{display:flex;gap:19px;align-items:center;flex-wrap:wrap}.primary{display:inline-flex;align-items:center;gap:12px;background:#222523;color:#fff;padding:9px 15px;border-radius:5px;font-size:13px;font-weight:700}.primary:hover{background:#2458d9}.textlink{font-size:13px;font-weight:700;color:#2458d9}.textlink:hover{text-decoration:underline}.detail{grid-column:1/-1;border-top:1px solid #e1e2dc;padding-top:12px;margin-top:-20px}.detail summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:650;color:#535d55;padding:7px 0}.detail summary::-webkit-details-marker{display:none}.detail summary::after{content:'+';font-size:19px;line-height:1}.detail[open] summary::after{content:'−'}.detailgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px;padding:18px 0 7px}.detailgrid h4{font-size:15px;letter-spacing:-.03em;margin:0 0 8px}.detailgrid p,.detailgrid li{font-size:13px;color:#525b55;margin:0 0 8px;line-height:1.8}.detailgrid ul{margin:0;padding-left:17px}.cap{margin-top:72px}.capgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding-bottom:54px}.capgrid h3{overflow-wrap:anywhere;font-size:16px;letter-spacing:-.03em;margin:10px 0 6px}.capgrid p{color:#5c655d;font-size:13px;margin:0}.capgrid .mono{color:#2458d9}.footer{background:#242927;color:#f6f7f3;padding:38px 0}.footgrid{display:flex;justify-content:space-between;align-items:center;gap:24px}.footer h2{font-size:26px;letter-spacing:-.05em;margin:0 0 6px}.footer p{color:#bfc6bf;font-size:13px;margin:0}.footer a{border:1px solid #687269;border-radius:5px;padding:9px 15px;font-size:13px}.skip{position:absolute;left:10px;top:-100px;background:white;padding:10px;z-index:9}.skip:focus{top:10px}@media(max-width:800px){.wrap{width:calc(100% - 44px)}.nav{height:61px}.hero{grid-template-columns:1fr;gap:25px;padding:48px 0 36px}.hero h1{font-size:clamp(52px,10vw,85px);margin:16px 0 20px}.side{display:none}.hero p{font-size:15px}.project{grid-template-columns:1fr;gap:19px;padding:15px 0 25px}.detail{margin-top:0}.detailgrid{grid-template-columns:1fr;gap:15px}.capgrid{grid-template-columns:1fr 1fr;gap:22px}.cap{margin-top:42px}.navlinks{gap:15px;font-size:12px}.navlinks a:nth-child(2){display:none}.sectionhead h2{font-size:23px}.sectionhead span{font-size:10px}.project h3{font-size:27px}.footgrid{align-items:flex-start;flex-direction:column}}@media(max-width:375px){.wrap{width:calc(100% - 32px)}.navlinks{gap:10px}.brand{font-size:17px}.hero h1{font-size:48px}.metric strong{font-size:27px}.metric span{font-size:11px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.top,.links,.footer a{display:none}.wrap{width:100%}.hero{padding:20px 0}.project{break-inside:avoid}.detail{display:block}.visual svg{max-height:200px}}</style></head><body><a class="skip" href="#main">본문 바로가기</a><header class="top"><nav class="wrap nav" aria-label="주 메뉴"><a class="brand" href="#top"><span class="mark" aria-hidden="true">SK</span> Suho Kim</a><div class="navlinks"><a href="#work">Work</a><a href="#about">Expertise</a><a class="gh" href="https://github.com/suhokim0501" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></nav></header><main id="main" class="wrap"><section class="hero" id="top"><div><div class="introline mono">Engineering portfolio / 김수호</div><h1>AI meets<br><span>Optimization.</span></h1><div class="ko">현실의 제약을, 작동하는 시스템으로.</div><p>산업공학과 인공지능을 공부하며 복잡한 문제를 계산 가능한 형태로 정의하고, 최적화와 AI의 결과를 실제로 활용할 수 있는 시스템으로 연결해 왔습니다.</p></div><aside class="side"><span class="mono muted">Profile</span><p><strong>김수호 / Suho Kim</strong>Industrial Engineering &amp; AI</p><p>AI tool integration<br>Combinatorial optimization<br>Computer vision</p><a href="#work">Explore my work ↓</a></aside></section><section id="work"><header class="sectionhead"><h2>Selected work</h2><span class="mono">03 Projects / 2024–2025</span></header><article class="project" id="scheduling"><div class="visual"><svg viewBox="0 0 560 300" role="img" aria-label="Claude MCP와 최적화 엔진 연결 개념도"><defs><pattern id="dots1" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#b9c8e7"/></pattern></defs><rect width="560" height="300" fill="url(#dots1)"/><g stroke="#7e9bd7" stroke-width="1.5" fill="none"><path d="M120 150H176M303 150H358M420 184V226H240V184" stroke-dasharray="5 5"/><path d="m168 145 8 5-8 5m182-10 8 5-8 5m-102 68-8-5 8-5"/></g><g font-family="Arial,sans-serif"><rect x="22" y="117" width="98" height="66" rx="10" fill="white" stroke="#c8d5ed"/><text x="71" y="144" text-anchor="middle" font-size="12" fill="#637593">USER</text><text x="71" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#263851">Request</text><rect x="176" y="105" width="127" height="90" rx="12" fill="#2458d9"/><text x="239.5" y="137" text-anchor="middle" font-size="12" fill="#d6e2ff">TOOL LAYER</text><text x="239.5" y="159" text-anchor="middle" font-size="19" font-weight="bold" fill="white">Claude MCP</text><text x="239.5" y="176" text-anchor="middle" font-size="11" fill="#e1eaff">16 tools</text><rect x="358" y="117" width="180" height="66" rx="10" fill="white" stroke="#c8d5ed"/><text x="448" y="143" text-anchor="middle" font-size="12" fill="#637593">SOLVER</text><text x="448" y="164" text-anchor="middle" font-size="16" font-weight="bold" fill="#263851">OR-Tools CP-SAT</text><rect x="300" y="212" width="122" height="27" rx="5" fill="#e8efff"/><text x="361" y="230" text-anchor="middle" font-size="11" fill="#36599d">RESULT + CONFIG</text><text x="24" y="37" font-size="11" letter-spacing="2" fill="#526b99">SYSTEM ARCHITECTURE</text><text x="24" y="277" font-size="10" fill="#62789b">CONCEPTUAL DIAGRAM / 01</text></g></svg></div><div><div class="projmeta"><span class="mono">01 / AI SYSTEMS</span><span class="mono muted">2025.07 – 08</span></div><h3>Claude 기반 간호사 스케줄링</h3><div class="eng">Conversational Scheduling · Omelet · Research internship</div><p class="description">기존 Scheduling Solver를 자연어로 사용할 수 있도록 MCP 인터페이스를 구축했습니다. 설정 변경부터 결과 비교까지 하나의 workflow로 연결했습니다.</p><div class="metric"><strong>16</strong><span>MCP Tools</span></div><div class="tags"><span>Python</span><span>FastMCP</span><span>Pydantic</span><span>pandas</span><span>OR-Tools CP-SAT</span></div><div class="links"><a class="primary" href="#detail-scheduling" data-expand="detail-scheduling">프로젝트 상세 <span aria-hidden="true">↘</span></a><a class="textlink" href="https://github.com/suhokim0501/claude-scheduling-demo" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><details class="detail" id="detail-scheduling"><summary>문제 정의 · 구현 및 기여 · 주요 성과</summary><div class="detailgrid"><div><h4>01 / 문제 정의</h4><p>기존 최적화 엔진을 이용하려면 코드를 실행하고 설정값을 직접 수정해야 했습니다. 현업 사용자가 생성 조건을 조정하고 결과를 검토한 뒤 재계산할 수 있는 인터페이스가 필요했습니다.</p><h4>02 / 설계 의사결정</h4><p>Claude가 사용자 요청을 해석해 MCP tool을 호출하고, 실제 근무 배정은 기존 CP-SAT Solver가 수행하도록 설계했습니다. result ID와 config를 함께 관리해 재생성과 결과 비교를 연결했습니다.</p></div><div><h4>03 / 구현 및 기여</h4><ul><li>FastMCP server 및 input validation, 근무표 생성·요약 tool을 구현하고 기존 Solver에 연동.</li><li>Default config와 사용자 설정을 병합해 weight 및 constraint 설정의 누락을 보완.</li><li>결과 비교 및 pandas DataFrame 기반 query 기능 구현.</li><li>근무코드 정보를 caching하여 query 결과의 해석을 지원.</li></ul><h4>04 / 주요 성과</h4><p>설정 조회·변경, 근무표 생성, 결과 분석·비교, data query 및 파일 출력을 지원하는 로컬 데모를 구현했습니다. 총 16개의 MCP tool을 지원하며 GitHub에 system architecture와 사용 시나리오를 정리했습니다.</p></div></div></details></article><article class="project" id="ogc"><div class="visual"><svg viewBox="0 0 560 300" role="img" aria-label="차량운반선의 적재 및 하역 접근성 개념도"><rect width="560" height="300" fill="#edf2ed"/><g font-family="Arial,sans-serif"><text x="24" y="37" font-size="11" letter-spacing="2" fill="#4e7364">GRAPH / ROUTE ACCESSIBILITY</text><path d="M78 77H402Q452 77 485 158Q452 238 402 238H78Q62 238 62 222V93Q62 77 78 77Z" fill="#fcfdfb" stroke="#99b1a6" stroke-width="2"/><rect x="99" y="94" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="140" y="94" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="181" y="94" width="33" height="17" rx="4" fill="#f1bd73" stroke="#b37836"/><rect x="222" y="94" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="263" y="94" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="304" y="94" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="345" y="94" width="33" height="17" rx="4" fill="#e4e9e2" stroke="#b8c7bd"/><rect x="99" y="120" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="140" y="120" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="181" y="120" width="33" height="17" rx="4" fill="#f1bd73" stroke="#b37836"/><rect x="222" y="120" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="263" y="120" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="304" y="120" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="345" y="120" width="33" height="17" rx="4" fill="#e4e9e2" stroke="#b8c7bd"/><rect x="99" y="183" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="140" y="183" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="181" y="183" width="33" height="17" rx="4" fill="#f1bd73" stroke="#b37836"/><rect x="222" y="183" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="263" y="183" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="304" y="183" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="345" y="183" width="33" height="17" rx="4" fill="#e4e9e2" stroke="#b8c7bd"/><rect x="99" y="209" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="140" y="209" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="181" y="209" width="33" height="17" rx="4" fill="#f1bd73" stroke="#b37836"/><rect x="222" y="209" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="263" y="209" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="304" y="209" width="33" height="17" rx="4" fill="#c4d2cd" stroke="#8fa69d"/><rect x="345" y="209" width="33" height="17" rx="4" fill="#e4e9e2" stroke="#b8c7bd"/><g fill="#9cb8a9"><circle cx="82" cy="158" r="3"/><circle cx="104" cy="158" r="3"/><circle cx="126" cy="158" r="3"/><circle cx="148" cy="158" r="3"/><circle cx="170" cy="158" r="3"/><circle cx="192" cy="158" r="3"/><circle cx="214" cy="158" r="3"/><circle cx="236" cy="158" r="3"/><circle cx="258" cy="158" r="3"/><circle cx="280" cy="158" r="3"/><circle cx="302" cy="158" r="3"/><circle cx="324" cy="158" r="3"/><circle cx="346" cy="158" r="3"/><circle cx="368" cy="158" r="3"/><circle cx="390" cy="158" r="3"/><circle cx="412" cy="158" r="3"/><circle cx="434" cy="158" r="3"/><circle cx="456" cy="158" r="3"/></g><path d="M198 129V158H456" stroke="#b26c21" stroke-width="3" fill="none" stroke-dasharray="6 5"/><path d="m448 152 9 6-9 6" stroke="#b26c21" fill="none" stroke-width="2"/><path d="M198 86V60H280" stroke="#a36b34" fill="none"/><text x="285" y="64" font-size="11" fill="#875821">EARLIER PORT</text><text x="469" y="162" font-size="11" fill="#466b5c">EXIT</text><text x="24" y="277" font-size="10" fill="#627c70">CONCEPTUAL DIAGRAM / 02</text></g></svg></div><div><div class="projmeta"><span class="mono">02 / OPTIMIZATION</span><span class="mono muted">2025.07 – 08</span></div><h3>차량운반선 적재 최적화</h3><div class="eng">Vehicle Stowage Optimization · Optimization Grand Challenge · Team project</div><p class="description">현재의 적재 효율뿐 아니라 이후 항구에서의 하역 접근성까지 고려하는 graph-based heuristic을 개발했습니다.</p><div class="metric"><strong>17 / 343</strong><span>전국 대회 팀 순위</span></div><div class="tags"><span>Python</span><span>NetworkX</span><span>NumPy</span><span>Multiprocessing</span></div><div class="links"><a class="primary" href="#detail-ogc" data-expand="detail-ogc">프로젝트 상세 <span aria-hidden="true">↘</span></a><a class="textlink" href="https://github.com/suhokim0501/opt-grand-challenge/tree/refactor/ogc-project-structure" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><details class="detail" id="detail-ogc"><summary>문제 정의 · 구현 및 기여 · 주요 성과</summary><div class="detailgrid"><div><h4>01 / 문제 정의</h4><p>먼저 내릴 차량의 이동 경로가 다른 차량에 막히면 재배치·반출 후 재선적 비용이 발생합니다. 현재 항구에서의 적재와 미래 하역 시점의 접근성을 함께 고려해야 했습니다.</p><h4>02 / 설계 의사결정</h4><p>빈 공간뿐 아니라 출구까지의 route accessibility를 평가합니다. 이동별 고정 비용과 거리의 합으로 비용을 계산하고, feasibility check를 거친 뒤 대회 기준 lower bound를 뺀 평가값으로 해를 비교합니다.</p></div><div><h4>03 / 구현 및 기여</h4><ul><li>선박 내부를 graph로 모델링하고 BFS·DFS로 경로 접근성을 평가.</li><li>목적 항구와 인접 차량의 도착 항구를 고려한 배치·이동·재배치 heuristic 구현 및 개선.</li><li>잔여 이동 비용의 lower bound를 이용해 현재 best solution을 개선할 수 없는 탐색을 pruning.</li><li>Edge shuffling과 탐색 순서 변경을 통해 다양한 해를 생성하고 multiprocessing으로 병렬 탐색.</li></ul><h4>04 / 주요 성과</h4><p>전국 343팀 중 17위. Refactoring 후 동일한 random seed에서 공개 예제 20개 모두 기존 코드와 동일한 경로 및 비용을 생성하는지 검증했습니다.</p></div></div></details></article><article class="project" id="vision"><div class="visual"><svg viewBox="0 0 560 300" role="img" aria-label="보행자 추적, 지면 좌표 및 이동속도 추정 개념도"><rect width="560" height="300" fill="#f0ece7"/><g font-family="Arial,sans-serif"><text x="24" y="37" font-size="11" letter-spacing="2" fill="#8b6955">VISION / MOTION ESTIMATION</text><path d="M70 245L210 70H352L490 245Z" fill="#d9d6d0"/><g fill="#fffaf3"><path d="M113 221H447L430 201H130Z"/><path d="M146 180H414L402 165H158Z"/><path d="M171 147H389L379 134H182Z"/><path d="M195 118H366L358 107H204Z"/></g><g stroke="#927050" stroke-width="1.4" fill="none" stroke-dasharray="4 4"><path d="M230 230L268 170L290 110"/><rect x="205" y="128" width="50" height="102"/><rect x="251" y="83" width="34" height="87"/><rect x="278" y="54" width="24" height="56"/></g><g stroke="#804e35" fill="#804e35"><circle cx="230" cy="151" r="9"/><path d="M230 161V192M214 174L230 164L245 177M230 190L215 222M230 190L244 222" stroke-width="5" stroke-linecap="round"/><circle cx="230" cy="230" r="4"/><circle cx="268" cy="170" r="4"/><circle cx="290" cy="110" r="4"/></g><path d="M268 170H354" fill="none" stroke="#9e795e"/><rect x="354" y="153" width="159" height="38" rx="5" fill="#fffaf4" stroke="#cbb39e"/><text x="366" y="169" font-size="10" fill="#8b6955">GROUND PLANE</text><text x="366" y="182" font-size="12" font-weight="bold" fill="#6b4835">Position → Velocity</text><text x="24" y="277" font-size="10" fill="#917660">CONCEPTUAL DIAGRAM / 03</text></g></svg></div><div><div class="projmeta"><span class="mono">03 / COMPUTER VISION</span><span class="mono muted">2024.01 – 02</span></div><h3>스마트 횡단보도</h3><div class="eng">Adaptive Pedestrian Crossing · Ambient AI · Team project</div><p class="description">보행자 인식 결과를 실제 이동 속도로 변환하고, 잔여 횡단 거리와 신호 시간을 비교해 필요한 추가 시간을 계산했습니다.</p><div class="metric"><strong>2위</strong><span>Ambient AI 경진대회</span></div><div class="tags"><span>Python</span><span>YOLOv8</span><span>ByteTrack</span><span>OpenCV</span><span>NumPy</span></div><div class="links"><a class="primary" href="#detail-vision" data-expand="detail-vision">프로젝트 상세 <span aria-hidden="true">↘</span></a><a class="textlink" href="https://github.com/suhokim0501/smart-crosswalk-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><details class="detail" id="detail-vision"><summary>문제 정의 · 구현 및 기여 · 주요 성과</summary><div class="detailgrid"><div><h4>01 / 문제 정의</h4><p>보행 속도가 느린 사람이 정해진 녹색 신호 시간 내에 횡단하지 못할 수 있습니다. 영상 속 움직임에서 필요한 추가 시간을 계산하고자 했습니다.</p><h4>02 / 설계 의사결정</h4><p>Bounding box의 하단 중심점을 ground plane 좌표로 변환하고, 시간에 따른 위치 변화로 이동 속도를 추정합니다. 보행 보조기구 분류 결과와 속도를 활용해 판단 대상을 선정하고, 필요한 횡단 시간과 남은 녹색 신호 시간을 비교합니다.</p></div><div><h4>03 / 구현 및 기여</h4><ul><li>YOLOv8 기반 object detection과 ByteTrack 기반 multi-object tracking을 연결한 vision pipeline 구현.</li><li>Velocity estimation 결과와 잔여 거리·신호 시간을 바탕으로 신호 연장 시간을 계산하는 로직 구현.</li></ul><h4>04 / 주요 성과</h4><p>서울대학교 데이터사이언스대학원 주최 Ambient AI 경진대회 2위. 공개 저장소에는 object tracking, classification, coordinate transformation, velocity estimation 등의 모듈과 실행 안내를 제공하며, synthetic trajectory 및 model test double을 활용한 38개 테스트를 포함합니다.</p></div></div></details></article></section><section class="cap" id="about"><header class="sectionhead"><h2>Technical expertise</h2><span class="mono">Methods &amp; tools</span></header><div class="capgrid"><div><span class="mono">01 / Systems</span><h3>AI Tool Integration</h3><p>MCP Tool Design · Config Management · Solver Integration</p></div><div><span class="mono">02 / Algorithms</span><h3>Mathematical Optimization</h3><p>Graph Search · Constraint Modeling · Heuristics · Pruning</p></div><div><span class="mono">03 / Validation</span><h3>Search &amp; Validation</h3><p>Random Seed Control · Iterative Search · Multiprocessing · Regression Testing</p></div><div><span class="mono">04 / Perception</span><h3>Computer Vision</h3><p>Object Detection &amp; Tracking · Coordinate Transformation · Velocity Estimation</p></div></div></section></main><footer class="footer"><div class="wrap footgrid"><div><h2>Suho Kim.</h2><p>AI · Optimization · Engineering portfolio</p></div><a href="https://github.com/suhokim0501" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a></div></footer><script>document.querySelectorAll('[data-expand]').forEach(a=>a.addEventListener('click',()=>{document.getElementById(a.dataset.expand).open=true}));function revealHash(){let id=location.hash.slice(1);let d=document.getElementById(id);if(d&&d.tagName==='DETAILS')d.open=true}window.addEventListener('hashchange',revealHash);revealHash();</script></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="김수호의 수리 최적화, 조합 최적화 알고리즘, AI 시스템 포트폴리오">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Suho Kim | Optimization &amp; AI Engineering Portfolio</title>
+  <style>
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{margin:0;background:#faf9f6;color:#202323;font-family:Inter,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans CJK KR","Malgun Gothic",sans-serif;font-size:15px;line-height:1.75;word-break:keep-all;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    a:focus-visible,summary:focus-visible{outline:2px solid #2458d9;outline-offset:5px}
+    ::selection{background:#d9e4ff}
+    .wrap{width:min(1160px,calc(100% - 96px));margin:auto}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;letter-spacing:.09em;text-transform:uppercase}
+    .muted{color:#646965}
+    .top{position:sticky;top:0;z-index:5;background:rgba(250,249,246,.94);backdrop-filter:blur(14px);border-bottom:1px solid #e2e1dc}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:-.045em;font-size:19px;display:flex;align-items:center;gap:10px}
+    .mark{display:grid;place-items:center;background:#1c201f;color:#fff;border-radius:50%;width:29px;height:29px;font-size:11px;letter-spacing:-.04em}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600}
+    .navlinks a:hover{color:#2458d9}
+    .navlinks .gh{border:1px solid #c9ccc6;padding:7px 13px;border-radius:6px;transition:border-color .15s,color .15s}
+    .navlinks .gh:hover{border-color:#2458d9}
+    .hero{padding:76px 0 56px;display:grid;grid-template-columns:1fr 270px;align-items:end;gap:60px}
+    .introline{display:flex;align-items:center;gap:12px;color:#606b75}
+    .introline::before{content:"";height:1px;width:29px;background:#2458d9}
+    .hero h1{font-size:clamp(56px,8vw,108px);font-weight:750;line-height:.96;letter-spacing:-.081em;margin:20px 0 24px}
+    .hero h1 span{display:block;color:#2458d9}
+    .hero p{font-size:17px;color:#5d625e;max-width:680px;margin:0;line-height:1.9}
+    .hero .ko{font-size:21px;font-weight:750;color:#202323;letter-spacing:-.04em;margin-bottom:12px}
+    .side{border-top:2px solid #242927;padding-top:12px;padding-bottom:3px}
+    .side p{font-size:13px;line-height:1.7;color:#60645f;margin:10px 0}
+    .side strong{display:block;font-size:16px;color:#242927}
+    .side a{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:#2458d9}
+    .sectionhead{border-top:1px solid #bfc3ba;display:flex;align-items:baseline;justify-content:space-between;padding:17px 0 25px;gap:16px}
+    .sectionhead h2{margin:0;font-size:25px;letter-spacing:-.05em}
+    .sectionhead span{color:#676f66}
+    .project{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:40px;padding:30px 0 38px;border-bottom:1px solid #d9dbd4;align-items:center}
+    .visual{overflow:hidden;border:1px solid #d5dbe6;border-radius:12px;line-height:0;background:#eef2fa;box-shadow:0 8px 26px rgba(20,30,48,.055);transition:transform .22s ease,box-shadow .22s ease}
+    .visual:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(20,30,48,.085)}
+    .visual svg{width:100%;height:auto;display:block}
+    .project:nth-of-type(2) .visual{background:#edf3ef;border-color:#cfe0d6}
+    .project:nth-of-type(3) .visual{background:#f3eee8;border-color:#e2d7cb}
+    .project h3{font-size:clamp(24px,3vw,32px);line-height:1.25;letter-spacing:-.05em;margin:10px 0 4px}
+    .eng{color:#666b66;font-size:13px}
+    .projmeta{display:flex;align-items:center;gap:12px;color:#646e65;flex-wrap:wrap}
+    .projmeta .mono{color:#2458d9;font-weight:700}
+    .description{color:#575f59;font-size:14px;margin:14px 0 18px;line-height:1.85}
+    .metrics{display:flex;flex-wrap:wrap;gap:16px 26px;margin-bottom:18px;padding:12px 0;border-top:1px solid #e6e7e1;border-bottom:1px solid #e6e7e1}
+    .metric{display:flex;flex-direction:column;gap:2px}
+    .metric strong{font-size:23px;line-height:1.15;letter-spacing:-.05em;color:#202323}
+    .metric span{font-size:11.5px;color:#646b64}
+    .tags{display:flex;flex-wrap:wrap;gap:6px 12px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#606965;font-size:11px;margin-bottom:18px}
+    .tags span:before{content:'#';color:#a0a9a1}
+    .links{display:flex;gap:19px;align-items:center;flex-wrap:wrap}
+    .primary{display:inline-flex;align-items:center;gap:12px;background:#1f2321;color:#fff;padding:9px 15px;border-radius:6px;font-size:13px;font-weight:700;transition:background .15s}
+    .primary:hover{background:#2458d9}
+    .textlink{font-size:13px;font-weight:700;color:#2458d9}
+    .textlink:hover{text-decoration:underline}
+    .detail{grid-column:1/-1;border-top:1px solid #e1e2dc;padding-top:12px;margin-top:-18px}
+    .detail summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:650;color:#535d55;padding:7px 0}
+    .detail summary::-webkit-details-marker{display:none}
+    .detail summary::after{content:'+';font-size:19px;line-height:1}
+    .detail[open] summary::after{content:'−'}
+    .detailgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px 36px;padding:18px 0 8px}
+    .detailgrid h4{font-size:14.5px;letter-spacing:-.03em;margin:0 0 8px;color:#202323}
+    .detailgrid h4:not(:first-child){margin-top:18px}
+    .detailgrid p,.detailgrid li{font-size:13px;color:#525b55;margin:0 0 7px;line-height:1.8}
+    .detailgrid ul{margin:0;padding-left:17px}
+    .detailgrid strong{color:#262d28;font-weight:650}
+    .detailgrid code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;background:#eeefe9;padding:1px 5px;border-radius:4px;color:#2c332f}
+    .cap{margin-top:72px}
+    .capgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding-bottom:54px}
+    .capgrid h3{overflow-wrap:anywhere;font-size:16px;letter-spacing:-.03em;margin:10px 0 6px}
+    .capgrid p{color:#5c655d;font-size:13px;margin:0}
+    .capgrid .mono{color:#2458d9}
+    .footer{background:#1f2422;color:#f6f7f3;padding:38px 0}
+    .footgrid{display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .footer h2{font-size:26px;letter-spacing:-.05em;margin:0 0 6px}
+    .footer p{color:#bfc6bf;font-size:13px;margin:0}
+    .footer a{border:1px solid #687269;border-radius:6px;padding:9px 15px;font-size:13px;transition:border-color .15s,background .15s}
+    .footer a:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+    .skip{position:absolute;left:10px;top:-100px;background:white;padding:10px;z-index:9}
+    .skip:focus{top:10px}
+    @media(max-width:800px){
+      .wrap{width:calc(100% - 44px)}
+      .nav{height:61px}
+      .hero{grid-template-columns:1fr;gap:25px;padding:48px 0 36px}
+      .hero h1{font-size:clamp(52px,10vw,85px);margin:16px 0 20px}
+      .side{display:none}
+      .hero p{font-size:15px}
+      .project{grid-template-columns:1fr;gap:20px;padding:20px 0 28px}
+      .detail{margin-top:0}
+      .detailgrid{grid-template-columns:1fr;gap:15px}
+      .capgrid{grid-template-columns:1fr 1fr;gap:22px}
+      .cap{margin-top:42px}
+      .navlinks{gap:15px;font-size:12px}
+      .navlinks a:nth-child(2){display:none}
+      .sectionhead h2{font-size:23px}
+      .sectionhead span{font-size:10px}
+      .project h3{font-size:26px}
+      .footgrid{align-items:flex-start;flex-direction:column}
+    }
+    @media(max-width:375px){
+      .wrap{width:calc(100% - 32px)}
+      .navlinks{gap:10px}
+      .brand{font-size:17px}
+      .hero h1{font-size:48px}
+      .metric strong{font-size:21px}
+      .metric span{font-size:11px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{
+      .top,.links,.footer a{display:none}
+      .wrap{width:100%}
+      .hero{padding:20px 0}
+      .project{break-inside:avoid}
+      .detail{display:block}
+      .visual{box-shadow:none}
+      .visual svg{max-height:220px}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="주 메뉴">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">SK</span> Suho Kim</a>
+      <div class="navlinks">
+        <a href="#work">Work</a>
+        <a href="#about">Expertise</a>
+        <a class="gh" href="https://github.com/suhokim0501" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" id="top">
+      <div>
+        <div class="introline mono">Optimization &amp; AI Engineering / 김수호</div>
+        <h1>Optimization<br><span>in Production.</span></h1>
+        <div class="ko">현장의 복잡한 제약을 수리 모델과 작동하는 시스템으로.</div>
+        <p>서울대학교에서 산업공학과 인공지능을 공부하며, 실제 현장의 운영 규칙을 정식 수리 모델·휴리스틱으로 정의하고 검증 가능한 소프트웨어와 AI 인터페이스로 연결해 왔습니다.</p>
+      </div>
+      <aside class="side">
+        <span class="mono muted">Profile</span>
+        <p><strong>김수호 / Suho Kim</strong>Industrial Engineering &amp; AI</p>
+        <p>Constraint Programming (CP-SAT)<br>Combinatorial Heuristics<br>AI Tooling &amp; Computer Vision</p>
+        <a href="#work">Explore my work ↓</a>
+      </aside>
+    </section>
+
+    <section id="work">
+      <header class="sectionhead">
+        <h2>Selected work</h2>
+        <span class="mono">03 Projects / 2024–2025</span>
+      </header>
+
+      <!-- PROJECT 01: NURSE SCHEDULING OPTIMIZATION ENGINE & MCP -->
+      <article class="project" id="scheduling">
+        <div class="visual">
+          <svg viewBox="0 0 600 360" role="img" aria-label="CP-SAT 스케줄링 최적화 엔진, 근무표 매트릭스 및 MCP 연동 다이어그램">
+            <defs>
+              <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f5f8ff"/>
+                <stop offset="100%" stop-color="#e8eefb"/>
+              </linearGradient>
+              <linearGradient id="solverCard" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#172033"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+              <linearGradient id="curveGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.38"/>
+                <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+              </linearGradient>
+              <pattern id="grid1" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M24 0H0V24" fill="none" stroke="#d5dff3" stroke-width="0.7" opacity="0.65"/>
+              </pattern>
+              <filter id="sh1" x="-10%" y="-10%" width="120%" height="125%">
+                <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#172554" flood-opacity="0.10"/>
+              </filter>
+            </defs>
+
+            <!-- Canvas -->
+            <rect width="600" height="360" fill="url(#bg1)"/>
+            <rect width="600" height="360" fill="url(#grid1)"/>
+
+            <!-- Top Header Bar -->
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <circle cx="28" cy="28" r="3.5" fill="#2458d9"/>
+              <text x="40" y="31.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#3b5380">CP-SAT ROSTERING PIPELINE</text>
+              <text x="572" y="31.5" text-anchor="end" font-size="10" letter-spacing="1" fill="#7488ad">01 / OPTIMIZATION</text>
+            </g>
+
+            <!-- LEFT CARD: Roster Constraint Matrix -->
+            <g filter="url(#sh1)">
+              <rect x="24" y="52" width="292" height="214" rx="12" fill="#ffffff" stroke="#d4ddf0" stroke-width="1"/>
+            </g>
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <text x="40" y="74" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#516487">SHIFT MATRIX · BOUNDARY CONTINUITY</text>
+              <rect x="250" y="62" width="52" height="17" rx="8.5" fill="#eef4ff"/>
+              <text x="276" y="73.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2458d9">FEASIBLE</text>
+            </g>
+
+            <!-- Column Headers -->
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" fill="#8292b0">
+              <text x="68" y="96" text-anchor="middle">T-2</text>
+              <text x="94" y="96" text-anchor="middle">T-1</text>
+              <text x="128" y="96" text-anchor="middle">D1</text>
+              <text x="156" y="96" text-anchor="middle">D2</text>
+              <text x="184" y="96" text-anchor="middle">D3</text>
+              <text x="212" y="96" text-anchor="middle">D4</text>
+              <text x="240" y="96" text-anchor="middle">D5</text>
+              <text x="268" y="96" text-anchor="middle">D6</text>
+              <text x="294" y="96" text-anchor="middle">D7</text>
+            </g>
+
+            <!-- Month Boundary Divider -->
+            <line x1="111" y1="88" x2="111" y2="232" stroke="#2458d9" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7"/>
+
+            <!-- Row Labels -->
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" fill="#64748b">
+              <text x="38" y="118">N01</text>
+              <text x="38" y="142">N02</text>
+              <text x="38" y="166">N03</text>
+              <text x="38" y="190">N04</text>
+              <text x="38" y="214">N05</text>
+            </g>
+
+            <!-- Roster Cells: D=#3b82f6, E=#0ea5e9, N=#1e293b, OFF=#e8edf7, Prev=opacity .45 -->
+            <g>
+              <!-- Row 1 -->
+              <rect x="58" y="106" width="20" height="17" rx="4" fill="#94a3b8" opacity="0.35"/>
+              <rect x="84" y="106" width="20" height="17" rx="4" fill="#94a3b8" opacity="0.35"/>
+              <rect x="118" y="106" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="145" y="106" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="172" y="106" width="22" height="17" rx="4" fill="#38bdf8"/>
+              <rect x="199" y="106" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="226" y="106" width="22" height="17" rx="4" fill="#1e293b"/>
+              <rect x="253" y="106" width="22" height="17" rx="4" fill="#1e293b"/>
+              <rect x="280" y="106" width="22" height="17" rx="4" fill="#e8eef8"/>
+
+              <!-- Row 2 -->
+              <rect x="58" y="130" width="20" height="17" rx="4" fill="#1e293b" opacity="0.4"/>
+              <rect x="84" y="130" width="20" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="118" y="130" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="145" y="130" width="22" height="17" rx="4" fill="#38bdf8"/>
+              <rect x="172" y="130" width="22" height="17" rx="4" fill="#38bdf8"/>
+              <rect x="199" y="130" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="226" y="130" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="253" y="130" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="280" y="130" width="22" height="17" rx="4" fill="#2458d9"/>
+
+              <!-- Row 3 -->
+              <rect x="58" y="154" width="20" height="17" rx="4" fill="#38bdf8" opacity="0.4"/>
+              <rect x="84" y="154" width="20" height="17" rx="4" fill="#38bdf8" opacity="0.4"/>
+              <rect x="118" y="154" width="22" height="17" rx="4" fill="#1e293b"/>
+              <rect x="145" y="154" width="22" height="17" rx="4" fill="#1e293b"/>
+              <rect x="172" y="154" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="199" y="154" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="226" y="154" width="22" height="17" rx="4" fill="#38bdf8"/>
+              <rect x="253" y="154" width="22" height="17" rx="4" fill="#38bdf8"/>
+              <rect x="280" y="154" width="22" height="17" rx="4" fill="#38bdf8"/>
+
+              <!-- Row 4 -->
+              <rect x="58" y="178" width="20" height="17" rx="4" fill="#2458d9" opacity="0.35"/>
+              <rect x="84" y="178" width="20" height="17" rx="4" fill="#2458d9" opacity="0.35"/>
+              <rect x="118" y="178" width="22" height="17" rx="4" fill="#38bdf8"/>
+              <rect x="145" y="178" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="172" y="178" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="199" y="178" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="226" y="178" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="253" y="178" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="280" y="178" width="22" height="17" rx="4" fill="#1e293b"/>
+
+              <!-- Row 5 -->
+              <rect x="58" y="202" width="20" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="84" y="202" width="20" height="17" rx="4" fill="#1e293b" opacity="0.4"/>
+              <rect x="118" y="202" width="22" height="17" rx="4" fill="#2458d9"/>
+              <rect x="145" y="202" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="172" y="202" width="22" height="17" rx="4" fill="#1e293b"/>
+              <rect x="199" y="202" width="22" height="17" rx="4" fill="#1e293b"/>
+              <rect x="226" y="202" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="253" y="202" width="22" height="17" rx="4" fill="#e8eef8"/>
+              <rect x="280" y="202" width="22" height="17" rx="4" fill="#38bdf8"/>
+            </g>
+
+            <!-- Cell Legend -->
+            <g font-family="Inter,sans-serif" font-size="9.5" fill="#5e6e8a">
+              <rect x="40" y="241" width="10" height="10" rx="2.5" fill="#2458d9"/>
+              <text x="55" y="249.5">Day</text>
+              <rect x="86" y="241" width="10" height="10" rx="2.5" fill="#38bdf8"/>
+              <text x="101" y="249.5">Evening</text>
+              <rect x="150" y="241" width="10" height="10" rx="2.5" fill="#1e293b"/>
+              <text x="165" y="249.5">Night</text>
+              <rect x="204" y="241" width="10" height="10" rx="2.5" fill="#e8eef8" stroke="#cbd5e1"/>
+              <text x="219" y="249.5">Off (2-Stage)</text>
+            </g>
+
+            <!-- Connector Arrow Left -> Right -->
+            <path d="M316 154 C330 154, 330 154, 344 154" stroke="#2458d9" stroke-width="1.8" fill="none"/>
+            <path d="M339 149 L346 154 L339 159" stroke="#2458d9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- RIGHT CARD: Dark CP-SAT Engine Telemetry -->
+            <g filter="url(#sh1)">
+              <rect x="348" y="52" width="228" height="214" rx="12" fill="url(#solverCard)" stroke="#29395a" stroke-width="1"/>
+            </g>
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <circle cx="368" cy="72" r="3.5" fill="#34d399"/>
+              <text x="378" y="75" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#93c5fd">OR-TOOLS CP-SAT ENGINE</text>
+            </g>
+
+            <!-- Convergence Curve Box -->
+            <rect x="364" y="90" width="196" height="82" rx="8" fill="#0b1220" stroke="#1e2d4a" stroke-width="1"/>
+            <text x="374" y="105" font-family="ui-monospace,monospace" font-size="8" fill="#64748b">OBJECTIVE PENALTY CONVERGENCE</text>
+            <line x1="374" y1="158" x2="550" y2="158" stroke="#1e293b" stroke-width="1"/>
+            <line x1="374" y1="136" x2="550" y2="136" stroke="#1e293b" stroke-width="0.7" stroke-dasharray="3 3"/>
+            <path d="M376 116 L396 122 L416 138 L442 142 L468 149 L504 152 L548 153 L548 158 L376 158 Z" fill="url(#curveGrad)"/>
+            <path d="M376 116 L396 122 L416 138 L442 142 L468 149 L504 152 L548 153" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="548" cy="153" r="3.5" fill="#34d399"/>
+
+            <!-- Engine Spec Pills -->
+            <g font-family="Inter,sans-serif" font-size="10" font-weight="600">
+              <rect x="364" y="184" width="94" height="28" rx="6" fill="#1e293b" stroke="#334155"/>
+              <text x="411" y="201.5" text-anchor="middle" fill="#e2e8f0">Hard · Soft</text>
+
+              <rect x="466" y="184" width="94" height="28" rx="6" fill="#1e293b" stroke="#334155"/>
+              <text x="513" y="201.5" text-anchor="middle" fill="#93c5fd">ε-Constraint</text>
+
+              <rect x="364" y="220" width="196" height="30" rx="6" fill="#1d3566" stroke="#3b66c4"/>
+              <text x="462" y="238.5" text-anchor="middle" fill="#ffffff">2-Stage Post-Processing &amp; Audit</text>
+            </g>
+
+            <!-- BOTTOM BAR: Claude MCP Control Loop -->
+            <g filter="url(#sh1)">
+              <rect x="24" y="286" width="552" height="50" rx="10" fill="#ffffff" stroke="#cdd8ee" stroke-width="1"/>
+            </g>
+            <g font-family="Inter,sans-serif">
+              <rect x="38" y="299" width="84" height="24" rx="6" fill="#2458d9"/>
+              <text x="80" y="314.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">Claude MCP</text>
+              <text x="136" y="315" font-size="12" font-weight="650" fill="#1e293b">16 Tools · Conversational Tuning &amp; Comparison</text>
+              <text x="560" y="314.5" text-anchor="end" font-family="ui-monospace,monospace" font-size="9.5" fill="#4f6896">CONFIG ⇄ SOLVER ⇄ DIFF</text>
+            </g>
+            <!-- Loop Connectors to Bottom Bar -->
+            <path d="M462 266 V286" stroke="#2458d9" stroke-width="1.5" stroke-dasharray="3 3"/>
+            <path d="M170 286 V266" stroke="#2458d9" stroke-width="1.5" stroke-dasharray="3 3"/>
+          </svg>
+        </div>
+
+        <div>
+          <div class="projmeta">
+            <span class="mono">01 / OPTIMIZATION ENGINE</span>
+            <span class="mono muted">2025.05 – 08</span>
+          </div>
+          <h3>간호사 스케줄링 최적화 엔진 &amp; MCP 연동</h3>
+          <div class="eng">Nurse Scheduling CP-SAT Solver &amp; Conversational Interface · Omelet · Research Internship</div>
+          <p class="description">병원 근무표 자동 생성 PoC를 위해 OR-Tools CP-SAT 기반 최적화 엔진의 제약 모델링·후처리·검증 체계를 구축하고, 현업 담당자가 자연어로 조건을 조정·비교할 수 있는 MCP 인터페이스로 확장했습니다.</p>
+          <div class="metrics">
+            <div class="metric">
+              <strong>2-Stage</strong>
+              <span>CP-SAT 모델링 · 후처리 분리</span>
+            </div>
+            <div class="metric">
+              <strong>ε-Hybrid</strong>
+              <span>가중치 + 상한 제약 정식화</span>
+            </div>
+            <div class="metric">
+              <strong>16 Tools</strong>
+              <span>MCP 자연어 제어 · 비교</span>
+            </div>
+          </div>
+          <div class="tags">
+            <span>Python</span><span>OR-Tools CP-SAT</span><span>ε-Constraint</span><span>FastMCP</span><span>Pydantic</span><span>pandas</span>
+          </div>
+          <div class="links">
+            <a class="primary" href="#detail-scheduling" data-expand="detail-scheduling">프로젝트 상세 <span aria-hidden="true">↘</span></a>
+            <a class="textlink" href="https://github.com/suhokim0501/claude-scheduling-demo" target="_blank" rel="noopener noreferrer">MCP Demo GitHub ↗</a>
+          </div>
+        </div>
+
+        <details class="detail" id="detail-scheduling" open>
+          <summary>문제 정의 · 최적화 모델링 및 튜닝 · 시스템 연동 · 주요 성과</summary>
+          <div class="detailgrid">
+            <div>
+              <h4>01 / 문제 정의 및 요구사항 정식화</h4>
+              <p>실제 병원 현장의 월간 근무표는 법정 근로·휴식 기준, 근무 형태별(교대·고정·야간 전담 등) 허용 규칙, 숙련도 구성, 전월 말 근무 이력이 복합적으로 얽혀 수기 작성과 검증에 큰 비용이 들었습니다. 현장 담당자와의 반복 피드백을 통해 비정형 운영 규칙을 정량 데이터 스키마와 수리 제약으로 구조화했습니다.</p>
+
+              <h4>02 / CP-SAT 모델링 및 설계 의사결정</h4>
+              <ul>
+                <li><strong>도메인 축소 &amp; 2단계 휴무 배정:</strong> 다종의 세부 휴무 유형을 솔버 내부에서는 단일 비근무 상태로 통합해 탐색 공간을 축소하고, 해 도출 후 우선순위·이월·누적 보상 규칙을 반영하는 후처리 단계로 분리 설계했습니다.</li>
+                <li><strong>ε-Constraint 하이브리드 목적함수:</strong> 단순 가중치 합만으로는 교대 편중이나 핵심 운영 기준 누락을 제어하기 어려워, 선호 반영·인원 구성·숙련도 배치·교대별 편차 등 핵심 지표에 허용 상한을 두는 ε-constraint를 결합했습니다.</li>
+                <li><strong>탐색 성능 튜닝:</strong> 선형화 수준, 프로빙 강도, 멀티워커 병렬 탐색 등 CP-SAT 파라미터를 비교 실험해 제한 시간 내 해 품질과 수렴 속도를 개선했습니다.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>03 / 엔진 구현, 검증 자동화 및 MCP 연동</h4>
+              <ul>
+                <li><strong>다중 Hard·Soft 제약 구현:</strong> 연속 근무 상한, 최소 휴식 시간, 야간 연속·회복 규칙, 금지 패턴, 월 경계 연속성(전월 이력 반영) 등의 필수 제약과, 선호도·부서 인원·숙련도 균형·근무 편차 최소화 등 연성 제약을 모듈화해 구현.</li>
+                <li><strong>독립 검증 체계 구축:</strong> 솔버 내부 모델링 오류를 방지하기 위해 제약별 독립 평가 함수, 자동 위반 리포트, 제약 단위 테스트 스위트를 별도로 구축.</li>
+                <li><strong>MCP 운영 워크플로우 연결:</strong> 코드 수정 없이 현업 조건을 반복 조정할 수 있도록 <code>FastMCP</code> 기반 16개 Tool을 연동해 설정 병합, 재생성, 결과 비교, DataFrame 쿼리까지 단일 흐름으로 구성.</li>
+              </ul>
+
+              <h4>04 / 주요 성과</h4>
+              <p>복수 병동 PoC 데이터에 대해 <strong>필수 근로 규칙과 핵심 운영 지표(인원 구성·숙련도 배치 등)를 충족하는 자동 스케줄 생성 파이프라인</strong>을 완성했습니다. 또한 제약 검증 자동화와 16개 MCP Tool 데모를 결합해, 현장 피드백에 따라 제약 우선순위와 허용 상한을 빠르게 실험·비교할 수 있는 기반을 마련했습니다. <span class="muted">(※ 보안상 고객사 고유 규칙·세부 코드는 일반화해 기술)</span></p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- PROJECT 02: VEHICLE CARRIER STOWAGE OPTIMIZATION -->
+      <article class="project" id="ogc">
+        <div class="visual">
+          <svg viewBox="0 0 600 360" role="img" aria-label="차량운반선 선내 그래프 토폴로지, 하역 접근성 경로 및 가지치기 시각화">
+            <defs>
+              <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f3f8f5"/>
+                <stop offset="100%" stop-color="#e5efe9"/>
+              </linearGradient>
+              <linearGradient id="routeGlow" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#d97706"/>
+              </linearGradient>
+              <pattern id="dots2" width="18" height="18" patternUnits="userSpaceOnUse">
+                <circle cx="1.5" cy="1.5" r="0.9" fill="#bdd2c6"/>
+              </pattern>
+              <filter id="sh2" x="-10%" y="-10%" width="120%" height="125%">
+                <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#143326" flood-opacity="0.09"/>
+              </filter>
+              <filter id="amberGlow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="3.5" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Canvas -->
+            <rect width="600" height="360" fill="url(#bg2)"/>
+            <rect width="600" height="360" fill="url(#dots2)"/>
+
+            <!-- Header -->
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <circle cx="28" cy="28" r="3.5" fill="#15803d"/>
+              <text x="40" y="31.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#2d5a46">VESSEL DECK GRAPH · ACCESSIBILITY HEURISTIC</text>
+              <text x="572" y="31.5" text-anchor="end" font-size="10" letter-spacing="1" fill="#618574">02 / GRAPH SEARCH</text>
+            </g>
+
+            <!-- Main Vessel Architectural Frame -->
+            <g filter="url(#sh2)">
+              <path d="M52 68 H434 Q492 68 538 164 Q492 260 434 260 H52 Q36 260 36 244 V84 Q36 68 52 68 Z" fill="#ffffff" stroke="#b9cfc3" stroke-width="1.5"/>
+              <path d="M58 76 H430 Q482 76 525 164 Q482 252 430 252 H58 Q44 252 44 238 V90 Q44 76 58 76 Z" fill="#f8fbf9" stroke="#dce9e2" stroke-width="1"/>
+            </g>
+
+            <!-- Graph Edges (Deck Topology) -->
+            <g stroke="#cadbd2" stroke-width="1.5" fill="none">
+              <!-- Horizontal spine & deck rows -->
+              <line x1="88" y1="112" x2="424" y2="112"/>
+              <line x1="88" y1="164" x2="496" y2="164" stroke="#b3cabd" stroke-width="2"/>
+              <line x1="88" y1="216" x2="424" y2="216"/>
+              <!-- Vertical bays -->
+              <line x1="88" y1="112" x2="88" y2="216"/>
+              <line x1="155" y1="112" x2="155" y2="216"/>
+              <line x1="222" y1="112" x2="222" y2="216"/>
+              <line x1="289" y1="112" x2="289" y2="216"/>
+              <line x1="356" y1="112" x2="356" y2="216"/>
+              <line x1="424" y1="112" x2="424" y2="216"/>
+            </g>
+
+            <!-- Highlighted Optimal Exit Route (Avoids Blocked Nodes) -->
+            <path d="M155 112 V164 H496" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22" filter="url(#amberGlow)"/>
+            <path d="M155 112 V164 H492" fill="none" stroke="url(#routeGlow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+            <!-- Route Directional Chevrons -->
+            <path d="M312 159 L320 164 L312 169" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M448 159 L456 164 L448 169" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Deck Nodes: Later Port (dark teal), Earlier Port Target (amber), Empty Accessible (white outline), Gate v0 -->
+            <g>
+              <!-- Top Row (y=112) -->
+              <rect x="74" y="99" width="28" height="26" rx="6" fill="#23473c"/>
+              <rect x="141" y="99" width="28" height="26" rx="6" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+              <rect x="208" y="99" width="28" height="26" rx="6" fill="#23473c"/>
+              <rect x="275" y="99" width="28" height="26" rx="6" fill="#3a6b5c"/>
+              <rect x="342" y="99" width="28" height="26" rx="6" fill="#ffffff" stroke="#8fb3a2" stroke-width="1.5"/>
+              <rect x="410" y="99" width="28" height="26" rx="6" fill="#ffffff" stroke="#8fb3a2" stroke-width="1.5"/>
+
+              <!-- Center Corridor Nodes (y=164) -->
+              <circle cx="88" cy="164" r="6" fill="#ffffff" stroke="#9bb7a9" stroke-width="1.5"/>
+              <circle cx="155" cy="164" r="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <circle cx="222" cy="164" r="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <circle cx="289" cy="164" r="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <circle cx="356" cy="164" r="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <circle cx="424" cy="164" r="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+
+              <!-- Bottom Row (y=216) -->
+              <rect x="74" y="203" width="28" height="26" rx="6" fill="#23473c"/>
+              <rect x="141" y="203" width="28" height="26" rx="6" fill="#3a6b5c"/>
+              <rect x="208" y="203" width="28" height="26" rx="6" fill="#f59e0b" opacity="0.82"/>
+              <rect x="275" y="203" width="28" height="26" rx="6" fill="#23473c"/>
+              <rect x="342" y="203" width="28" height="26" rx="6" fill="#3a6b5c"/>
+              <rect x="410" y="203" width="28" height="26" rx="6" fill="#ffffff" stroke="#8fb3a2" stroke-width="1.5"/>
+
+              <!-- Gate Node v0 -->
+              <rect x="488" y="146" width="44" height="36" rx="8" fill="#143326"/>
+              <text x="510" y="162" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8.5" fill="#86efac">GATE</text>
+              <text x="510" y="175" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#ffffff">v₀</text>
+            </g>
+
+            <!-- Node Port Labels -->
+            <g font-family="ui-monospace,monospace" font-size="9" font-weight="700" text-anchor="middle">
+              <text x="88" y="115" fill="#d1fae5">P3</text>
+              <text x="155" y="115" fill="#ffffff">P1</text>
+              <text x="222" y="115" fill="#d1fae5">P3</text>
+              <text x="289" y="115" fill="#e2f5ec">P2</text>
+              <text x="88" y="219" fill="#d1fae5">P3</text>
+              <text x="155" y="219" fill="#e2f5ec">P2</text>
+              <text x="222" y="219" fill="#ffffff">P1</text>
+              <text x="289" y="219" fill="#d1fae5">P3</text>
+              <text x="356" y="219" fill="#e2f5ec">P2</text>
+            </g>
+
+            <!-- Bottom Telemetry Cards -->
+            <g filter="url(#sh2)">
+              <rect x="24" y="282" width="188" height="54" rx="10" fill="#ffffff" stroke="#cde0d5"/>
+              <rect x="224" y="282" width="174" height="54" rx="10" fill="#ffffff" stroke="#cde0d5"/>
+              <rect x="410" y="282" width="166" height="54" rx="10" fill="#143326"/>
+            </g>
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <text x="38" y="301" font-size="8.5" fill="#648373">NODE LEGEND</text>
+              <rect x="38" y="311" width="10" height="10" rx="2.5" fill="#f59e0b"/>
+              <text x="53" y="319.5" font-family="Inter,sans-serif" font-size="10" fill="#2c3e35">Early P1</text>
+              <rect x="108" y="311" width="10" height="10" rx="2.5" fill="#23473c"/>
+              <text x="123" y="319.5" font-family="Inter,sans-serif" font-size="10" fill="#2c3e35">Later P2–P3</text>
+
+              <text x="238" y="301" font-size="8.5" fill="#648373">SEARCH STRATEGY</text>
+              <text x="238" y="321" font-family="Inter,sans-serif" font-size="11.5" font-weight="700" fill="#1f372d">LB Pruning · 4 Workers</text>
+
+              <text x="424" y="301" font-size="8.5" fill="#86efac">BENCHMARK (PROB 1–2)</text>
+              <text x="424" y="322" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#ffffff">−85.7% / −91.9%</text>
+            </g>
+          </svg>
+        </div>
+
+        <div>
+          <div class="projmeta">
+            <span class="mono">02 / COMBINATORIAL OPTIMIZATION</span>
+            <span class="mono muted">2025.07 – 08</span>
+          </div>
+          <h3>차량운반선 적재 최적화</h3>
+          <div class="eng">Vehicle Carrier Stowage Optimization · Optimization Grand Challenge · Team Project</div>
+          <p class="description">다항구 차량운반선의 선적·하역·재배치 총비용을 최소화하기 위해, 미래 하역 접근성을 사전식 점수로 평가하고 하한 기반 가지치기를 결합한 병렬 그래프 휴리스틱을 개발했습니다.</p>
+          <div class="metrics">
+            <div class="metric">
+              <strong>17 / 343</strong>
+              <span>전국 대회 순위 (상위 5%)</span>
+            </div>
+            <div class="metric">
+              <strong>−85~92%</strong>
+              <span>기준 알고리즘 대비 초과비용</span>
+            </div>
+            <div class="metric">
+              <strong>20 / 20</strong>
+              <span>공개 예제 회귀·재현 검증</span>
+            </div>
+          </div>
+          <div class="tags">
+            <span>Python</span><span>NetworkX</span><span>NumPy</span><span>Multiprocessing</span><span>Graph Heuristics</span>
+          </div>
+          <div class="links">
+            <a class="primary" href="#detail-ogc" data-expand="detail-ogc">프로젝트 상세 <span aria-hidden="true">↘</span></a>
+            <a class="textlink" href="https://github.com/suhokim0501/opt-grand-challenge/tree/refactor/ogc-project-structure" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <details class="detail" id="detail-ogc">
+          <summary>문제 정의 · 알고리즘 설계 · 구현 및 검증 · 주요 성과</summary>
+          <div class="detailgrid">
+            <div>
+              <h4>01 / 문제 정의</h4>
+              <p>선박 내부 통로가 좁은 그래프 환경에서 먼저 하역할 차량의 출구 경로가 다른 차량에 막히면 선내 재배치 또는 게이트 반출 후 재선적 비용(<code>F + 경로 간선 수</code>)이 발생합니다. 제한 시간 내에 전 항구 수요를 만족하면서 누적 이동 비용을 최소화해야 했습니다.</p>
+
+              <h4>02 / 알고리즘 설계 의사결정</h4>
+              <ul>
+                <li><strong>5단계 사전식 배치 점수(<code>find_best_node</code>):</strong> 선행 하역 차량 접근성 → 현 항구 하역 접근성 → 잔여 도달 가능 빈 공간 수 → 인접 차량 도착 항구 페널티(가중치 0.25) → DFS 방문 순서로 미래 병목을 선제적으로 방지했습니다.</li>
+                <li><strong>병목 노드 사전 분석:</strong> 각 노드에서 게이트까지 최대 30개 단순 경로의 공통 내부 노드를 추출해 재배치 시 회피 후보로 활용했습니다.</li>
+                <li><strong>하한 기반 가지치기(Pruning):</strong> 현재 누적 비용과 항구별 잔여 최소 이동 비용(Lower Bound)의 합이 기존 최적해를 개선할 수 없으면 즉시 탐색을 중단했습니다.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>03 / 병렬 탐색 및 엔지니어링 검증</h4>
+              <ul>
+                <li><strong>다양화 병렬 탐색:</strong> 간선 셔플링과 DFS 전·후위 순서를 교차 적용해 워커별 독립 난수 시드로 4-worker <code>multiprocessing</code> 반복 탐색을 구현.</li>
+                <li><strong>모듈화 및 회귀 테스트:</strong> 제출 코드를 16개 모듈(<code>ogc/</code> 패키지)과 CLI로 리팩토링하고, 경로 일관성·가지치기·병렬 실행·오류 처리를 검증하는 <strong>23개 자동화 테스트</strong> 구축.</li>
+              </ul>
+
+              <h4>04 / 주요 성과</h4>
+              <p>전국 <strong>343팀 중 17위(상위 5.0%)</strong>를 기록했습니다. 공개 예제 1·2 단일 시도 비교(<code>seed=0</code>)에서 기준 알고리즘 대비 <code>cost - LB</code> 평가값을 각각 <strong>588 → 84(−85.7%)</strong>, <strong>2,331 → 189(−91.9%)</strong>로 단축했으며, 리팩토링 후 <strong>공개 예제 20개 전수</strong>에서 원본 제출본과 경로·총비용 100% 일치 및 이중 검증기 통과를 확인했습니다.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- PROJECT 03: SMART CROSSWALK -->
+      <article class="project" id="vision">
+        <div class="visual">
+          <svg viewBox="0 0 600 360" role="img" aria-label="CCTV 객체 탐지, 호모그래피 지면 투영 및 선형 회귀 속도 추정 파이프라인">
+            <defs>
+              <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f7f3ee"/>
+                <stop offset="100%" stop-color="#ede6dd"/>
+              </linearGradient>
+              <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#2c3035"/>
+                <stop offset="100%" stop-color="#1b1e22"/>
+              </linearGradient>
+              <pattern id="grid3" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M20 0H0V20" fill="none" stroke="#e2d8cc" stroke-width="0.7"/>
+              </pattern>
+              <filter id="sh3" x="-10%" y="-10%" width="120%" height="125%">
+                <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#3a2618" flood-opacity="0.09"/>
+              </filter>
+            </defs>
+
+            <!-- Canvas -->
+            <rect width="600" height="360" fill="url(#bg3)"/>
+            <rect width="600" height="360" fill="url(#grid3)"/>
+
+            <!-- Header -->
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <circle cx="28" cy="28" r="3.5" fill="#c2410c"/>
+              <text x="40" y="31.5" font-size="10" font-weight="600" letter-spacing="1.4" fill="#7c472e">PERCEPTION · HOMOGRAPHY VELOCITY ESTIMATION</text>
+              <text x="572" y="31.5" text-anchor="end" font-size="10" letter-spacing="1" fill="#987660">03 / COMPUTER VISION</text>
+            </g>
+
+            <!-- LEFT PANEL: Camera Frame & Detection Reticles -->
+            <g filter="url(#sh3)">
+              <rect x="24" y="52" width="268" height="218" rx="12" fill="#181b1f" stroke="#363a40" stroke-width="1"/>
+            </g>
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <circle cx="40" cy="70" r="3" fill="#ef4444"/>
+              <text x="49" y="73" font-size="9" fill="#d4d4d8">CAM_01 · 640×360 · 4FPS</text>
+            </g>
+
+            <!-- Perspective Crosswalk inside Camera Frame -->
+            <path d="M36 254 L94 94 H222 L280 254 Z" fill="url(#roadGrad)"/>
+            <g fill="#f5f3ef" opacity="0.88">
+              <path d="M56 238 H260 L249 218 H67 Z"/>
+              <path d="M75 202 H241 L232 185 H84 Z"/>
+              <path d="M92 170 H224 L217 156 H99 Z"/>
+              <path d="M107 142 H209 L203 130 H113 Z"/>
+              <path d="M119 118 H197 L193 109 H123 Z"/>
+            </g>
+
+            <!-- Perspective Trajectory Trail -->
+            <path d="M138 230 L154 186 L167 148" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="4 3"/>
+
+            <!-- Detection Reticle 1 (Target Pedestrian - Priority) -->
+            <g stroke="#fb923c" stroke-width="2" fill="none">
+              <rect x="112" y="132" width="52" height="98" rx="4" fill="#fb923c" fill-opacity="0.12" stroke-width="1.2"/>
+              <!-- Corner Brackets -->
+              <path d="M112 144 V132 H124 M152 132 H164 V144 M112 218 V230 H124 M152 230 H164 V218"/>
+            </g>
+            <!-- Ground Contact Point (Bottom Center) -->
+            <circle cx="138" cy="230" r="4.5" fill="#fb923c" stroke="#ffffff" stroke-width="1.5"/>
+            <!-- Label Pill -->
+            <rect x="112" y="112" width="104" height="17" rx="4" fill="#c2410c"/>
+            <text x="118" y="123.5" font-family="ui-monospace,monospace" font-size="8.5" font-weight="700" fill="#ffffff">ID#04 · ASSIST 0.95</text>
+
+            <!-- Detection Reticle 2 (Secondary Pedestrian) -->
+            <g stroke="#94a3b8" stroke-width="1.3" fill="none" opacity="0.85">
+              <rect x="184" y="118" width="32" height="62" rx="3" fill="#94a3b8" fill-opacity="0.1"/>
+              <circle cx="200" cy="180" r="3" fill="#cbd5e1"/>
+            </g>
+            <rect x="184" y="102" width="58" height="14" rx="3" fill="#334155"/>
+            <text x="189" y="112" font-family="ui-monospace,monospace" font-size="7.5" fill="#e2e8f0">ID#09 1.2m/s</text>
+
+            <!-- Bridge Arrow: Homography Matrix H -->
+            <g>
+              <path d="M292 162 H324" stroke="#c2410c" stroke-width="2" fill="none"/>
+              <path d="M318 157 L325 162 L318 167" stroke="#c2410c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="295" y="138" width="26" height="18" rx="4" fill="#fff7ed" stroke="#fdba74"/>
+              <text x="308" y="150.5" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" font-weight="700" fill="#c2410c">H</text>
+            </g>
+
+            <!-- RIGHT PANEL: Bird's-Eye Ground Plane & Linear Regression -->
+            <g filter="url(#sh3)">
+              <rect x="328" y="52" width="248" height="218" rx="12" fill="#ffffff" stroke="#dfd3c5" stroke-width="1"/>
+            </g>
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <text x="344" y="73" font-size="9" font-weight="700" letter-spacing="1" fill="#7c472e">GROUND PLANE · LINEAR REGRESSION</text>
+            </g>
+
+            <!-- Coordinate Plot -->
+            <rect x="344" y="86" width="216" height="122" rx="8" fill="#fbf8f5" stroke="#ece3d8"/>
+            <!-- Plot Grid -->
+            <g stroke="#e8dfd3" stroke-width="0.8">
+              <line x1="344" y1="116" x2="560" y2="116"/>
+              <line x1="344" y1="147" x2="560" y2="147"/>
+              <line x1="344" y1="178" x2="560" y2="178"/>
+              <line x1="398" y1="86" x2="398" y2="208"/>
+              <line x1="452" y1="86" x2="452" y2="208"/>
+              <line x1="506" y1="86" x2="506" y2="208"/>
+            </g>
+            <!-- Regression Line -->
+            <line x1="362" y1="194" x2="538" y2="104" stroke="#c2410c" stroke-width="2.2" stroke-linecap="round"/>
+            <!-- Sampled Ground-Plane Track Points -->
+            <g fill="#c2410c" stroke="#ffffff" stroke-width="1.5">
+              <circle cx="372" cy="189" r="4"/>
+              <circle cx="404" cy="174" r="4"/>
+              <circle cx="436" cy="154" r="4"/>
+              <circle cx="468" cy="141" r="4"/>
+              <circle cx="500" cy="122" r="4"/>
+              <circle cx="530" cy="108" r="4"/>
+            </g>
+            <!-- Filtered Outlier Point -->
+            <circle cx="452" cy="184" r="3.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="2 2"/>
+            <text x="460" y="187" font-family="ui-monospace,monospace" font-size="7.5" fill="#94a3b8">OUTLIER (|r|&lt;0.9)</text>
+
+            <!-- Regression Stats -->
+            <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+              <rect x="344" y="220" width="104" height="36" rx="7" fill="#fff7ed" stroke="#fed7aa"/>
+              <text x="354" y="234" font-size="8" fill="#9a3412">EST. VELOCITY</text>
+              <text x="354" y="249" font-size="12" font-weight="700" fill="#7c2d12">0.70 m/s</text>
+
+              <rect x="456" y="220" width="104" height="36" rx="7" fill="#ecfdf5" stroke="#a7f3d0"/>
+              <text x="466" y="234" font-size="8" fill="#065f46">SIGNAL ACTION</text>
+              <text x="466" y="249" font-size="12" font-weight="700" fill="#047857">+6.0s EXT</text>
+            </g>
+
+            <!-- BOTTOM TELEMETRY STRIP -->
+            <g filter="url(#sh3)">
+              <rect x="24" y="286" width="552" height="50" rx="10" fill="#ffffff" stroke="#dfd3c5" stroke-width="1"/>
+            </g>
+            <g font-family="Inter,sans-serif">
+              <rect x="38" y="299" width="96" height="24" rx="6" fill="#292524"/>
+              <text x="86" y="314.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">CPU Pipeline</text>
+              <text x="148" y="315" font-size="12" font-weight="650" fill="#292524">10s Clip Latency: 17.33s → 7.28s (−58%)</text>
+              <text x="560" y="314.5" text-anchor="end" font-family="ui-monospace,monospace" font-size="9.5" fill="#9a3412">mAP50 0.95 · 38 TESTS</text>
+            </g>
+          </svg>
+        </div>
+
+        <div>
+          <div class="projmeta">
+            <span class="mono">03 / COMPUTER VISION</span>
+            <span class="mono muted">2024.01 – 02</span>
+          </div>
+          <h3>스마트 횡단보도 신호 연장 시스템</h3>
+          <div class="eng">Adaptive Pedestrian Crossing · SNU Ambient AI Bootcamp · Team Project</div>
+          <p class="description">CCTV 영상에서 교통약자와 보행 속도를 실시간 추정해, 잔여 횡단 거리에 맞춰 필요한 녹색 신호 연장 시간을 산출하는 CPU 기반 비전 파이프라인을 구축했습니다.</p>
+          <div class="metrics">
+            <div class="metric">
+              <strong>2위</strong>
+              <span>서울대 Ambient AI 경진대회</span>
+            </div>
+            <div class="metric">
+              <strong>−58%</strong>
+              <span>CPU 추론 시간 (17.3s → 7.3s)</span>
+            </div>
+            <div class="metric">
+              <strong>mAP50 0.95</strong>
+              <span>5클래스 탐지 · 38개 테스트</span>
+            </div>
+          </div>
+          <div class="tags">
+            <span>Python</span><span>YOLOv8</span><span>ByteTrack</span><span>OpenCV</span><span>Homography</span><span>Linear Regression</span>
+          </div>
+          <div class="links">
+            <a class="primary" href="#detail-vision" data-expand="detail-vision">프로젝트 상세 <span aria-hidden="true">↘</span></a>
+            <a class="textlink" href="https://github.com/suhokim0501/smart-crosswalk-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <details class="detail" id="detail-vision">
+          <summary>문제 정의 · 파이프라인 설계 · 성능 최적화 · 주요 성과</summary>
+          <div class="detailgrid">
+            <div>
+              <h4>01 / 문제 정의</h4>
+              <p>보행보조기구 이용 교통약자의 평균 보행속도(약 0.70m/s)는 일반 보행신호 기준(1.0m/s) 대비 4차선 도로 기준 약 6초가 부족합니다. 기존 스마트 신호등은 모든 보행자에게 일괄 연장하거나 잔여 시간을 예측하지 못하는 한계가 있었습니다.</p>
+
+              <h4>02 / 설계 의사결정</h4>
+              <ul>
+                <li><strong>호모그래피 기반 실좌표 속도 추정:</strong> 바운딩 박스 하단 중심점을 <code>cv2.findHomography</code>로 지면 2D 실좌표로 변환하고, 프레임-위치 선형 회귀 기울기로 실제 보행 속도를 계산했습니다.</li>
+                <li><strong>2단계 탐지·분류 및 ID Switching 제거:</strong> 5개 클래스(일반·목발·보행기·지팡이·휠체어) 데이터를 1,035~1,993장 수준으로 재밸런싱하고, 10프레임 분류 확률 평균 및 상관계수 <code>|r| &lt; 0.9</code> 비선형 궤적 필터링으로 오탐과 ID Switching을 억제했습니다.</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>03 / 실시간 CPU 연산 최적화 및 구현</h4>
+              <ul>
+                <li><code>YOLOv8 + ByteTrack</code> 다중 객체 추적 파이프라인 및 잔여 거리·신호 시간 기반 연장 시간 산출 로직 구현.</li>
+                <li>4fps 다운샘플링, <code>640×360</code> 해상도 최적화, 고속·역방향·부분 등장(20% 미만) 보행자 사전 제거로 CPU 환경에서 10초 영상 처리 시간을 <strong>17.33초 → 7.28초(58% 단축)</strong>해 의사결정 마감 시간 내 처리 달성.</li>
+              </ul>
+
+              <h4>04 / 주요 성과</h4>
+              <p>서울대학교 데이터사이언스대학원 주최 <strong>Ambient AI 경진대회 2위</strong>를 수상했습니다. 5클래스 탐지 모델 <strong>mAP50 ~0.95 / Precision ~0.95 / Recall ~0.90</strong>을 달성했으며, 공개 저장소에 synthetic trajectory 및 test double 기반 <strong>38개 자동화 테스트</strong>를 포함해 재현성을 확보했습니다.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <section class="cap" id="about">
+      <header class="sectionhead">
+        <h2>Technical expertise</h2>
+        <span class="mono">Methods &amp; tools</span>
+      </header>
+      <div class="capgrid">
+        <div>
+          <span class="mono">01 / Modeling</span>
+          <h3>Mathematical Optimization</h3>
+          <p>OR-Tools CP-SAT · Hard/Soft Constraints · ε-Constraint Hybrid · Parameter Tuning</p>
+        </div>
+        <div>
+          <span class="mono">02 / Algorithms</span>
+          <h3>Combinatorial Heuristics</h3>
+          <p>Graph Search (BFS/DFS) · Lexicographical Scoring · Lower-Bound Pruning · Multiprocessing</p>
+        </div>
+        <div>
+          <span class="mono">03 / Systems</span>
+          <h3>AI &amp; Solver Integration</h3>
+          <p>FastMCP Tool Design · Pydantic Validation · Post-Processing Pipelines · Regression Testing</p>
+        </div>
+        <div>
+          <span class="mono">04 / Perception</span>
+          <h3>Computer Vision</h3>
+          <p>YOLOv8 &amp; ByteTrack · Homography Mapping · Velocity Regression · CPU Latency Optimization</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footgrid">
+      <div>
+        <h2>Suho Kim.</h2>
+        <p>Optimization · Algorithms · AI Engineering Portfolio</p>
+      </div>
+      <a href="https://github.com/suhokim0501" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('[data-expand]').forEach(a =>
+      a.addEventListener('click', () => {
+        document.getElementById(a.dataset.expand).open = true;
+      })
+    );
+    function revealHash() {
+      const id = location.hash.slice(1);
+      const d = document.getElementById(id);
+      if (d && d.tagName === 'DETAILS') d.open = true;
+    }
+    window.addEventListener('hashchange', revealHash);
+    revealHash();
+  </script>
+</body>
+</html>
